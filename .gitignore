@@ -1,0 +1,40 @@
+# Maven build directory
+/target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Dependency directories (optional if you use Maven repository locally)
+/lib/
+/dependency-reduced-pom.xml
+
+# Others
+*.class
